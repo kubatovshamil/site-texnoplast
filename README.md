@@ -4,7 +4,7 @@
 
 1. Метаданные страниц
 
-[click here to jump to my anchor](#custom_anchor_name)
+[1.1 Страница просмотра](#detail_page)
 
 2. Метаданные полей
 
@@ -14,7 +14,4 @@
 
 ## Метаданные страниц
 
-<a name="custom_anchor_name">Раздел</a>
-
-### Страница просмотра
-```php`
+###<a name="detail_page">Раздел</a>
